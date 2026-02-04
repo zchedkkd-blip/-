@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="src/style.css">
+    <title>Админ-панель системы лояльности</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-cup-hot-fill"></i> Кофе Хауз - Панель администратора
+            </a>
+            <div class="navbar-nav">
+                <a href="index.html" class="nav-link btn btn-danger btn-sm mx-1">
+                    <i class="bi bi-box-arrow-right"></i> Выйти
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <!-- Приветствие -->
+        <div class="alert alert-success">
+            <h4><i class="bi bi-person-badge"></i> Здравствуйте, Администратор!</h4>
+            <p class="mb-0">Управляйте меню, пользователями и транзакциями системы лояльности</p>
+        </div>
+
+        <!-- Кнопки управления -->
+        <div class="row mb-4">
+            <div class="col-md-3 mb-2">
+                <a href="user_add.html" class="btn btn-success w-100 py-3">
+                    <i class="bi bi-plus-circle"></i><br>Добавить товар
+                </a>
+            </div>
+            <div class="col-md-3 mb-2">
+                <button class="btn btn-primary w-100 py-3">
+                    <i class="bi bi-people"></i><br>Пользователи
+                </button>
+            </div>
+            <div class="col-md-3 mb-2">
+                <button class="btn btn-info w-100 py-3">
+                    <i class="bi bi-cash-coin"></i><br>Транзакции
+                </button>
+            </div>
+            <div class="col-md-3 mb-2">
+                <button class="btn btn-warning w-100 py-3">
+                    <i class="bi bi-graph-up"></i><br>Отчеты
+                </button>
+            </div>
+        </div>
+
+        <!-- Таблица меню -->
+        <div class="card shadow mb-4">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0"><i class="bi bi-menu-app"></i> Меню кафе</h5>
+            </div>
+            <div class="card-body">
+                <table class="table table-striped table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>№</th>
+                            <th>Наименование</th>
+                            <th>Категория</th>
+                            <th>Количество</th>
+                            <th>Цена (руб.)</th>
+                            <th>Цена (баллы)</th>
+                            <th>Действия</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><strong>Капучино</strong></td>
+                            <td><span class="badge bg-info">Напитки</span></td>
+                            <td>300 мл</td>
+                            <td>250.00 ₽</td>
+                            <td><span class="badge bg-success">25 баллов</span></td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-primary">
+                                    <i class="bi bi-eye"></i>
+                                </button>
+                                <button class="btn btn-sm btn-outline-warning">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                                <button class="btn btn-sm btn-outline-danger">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><strong>Латте</strong></td>
+                            <td><span class="badge bg-info">Напитки</span></td>
+                            <td>400 мл</td>
+                            <td>280.00 ₽</td>
+                            <td><span class="badge bg-success">28 баллов</span></td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-primary">
+                                    <i class="bi bi-eye"></i>
+                                </button>
+                                <button class="btn btn-sm btn-outline-warning">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                                <button class="btn btn-sm btn-outline-danger">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><strong>Чизкейк Нью-Йорк</strong></td>
+                            <td><span class="badge bg-warning">Десерты</span></td>
+                            <td>150 г</td>
+                            <td>320.00 ₽</td>
+                            <td><span class="badge bg-success">32 баллов</span></td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-primary">
+                                    <i class="bi bi-eye"></i>
+                                </button>
+                                <button class="btn btn-sm btn-outline-warning">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                                <button class="btn btn-sm btn-outline-danger">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><strong>Круассан с шоколадом</strong></td>
+                            <td><span class="badge bg-secondary">Выпечка</span></td>
+                            <td>120 г</td>
+                            <td>180.00 ₽</td>
+                            <td><span class="badge bg-success">18 баллов</span></td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-primary">
+                                    <i class="bi bi-eye"></i>
+                                </button>
+                                <button class="btn btn-sm btn-outline-warning">
+                                    <i class="bi bi-pencil"></i>
+                                </button>
+                                <button class="btn btn-sm btn-outline-danger">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <!-- Пагинация -->
+                <nav aria-label="Навигация по страницам">
+                    <ul class="pagination justify-content-center">
+                        <li class="page-item disabled">
+                            <a class="page-link" href="#">Назад</a>
+                        </li>
+                        <li class="page-item active">
+                            <a class="page-link" href="#">1</a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link" href="#">2</a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link" href="#">3</a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link" href="#">Вперед</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Статистика -->
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <div class="card text-white bg-primary">
+                    <div class="card-body text-center">
+                        <h1 class="display-6">15</h1>
+                        <p class="card-text">Позиций в меню</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="card text-white bg-success">
+                    <div class="card-body text-center">
+                        <h1 class="display-6">5</h1>
+                        <p class="card-text">Активных пользователей</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="card text-white bg-warning">
+                    <div class="card-body text-center">
+                        <h1 class="display-6">10</h1>
+                        <p class="card-text">Транзакций сегодня</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="card text-white bg-info">
+                    <div class="card-body text-center">
+                        <h1 class="display-6">1,250</h1>
+                        <p class="card-text">Всего баллов в системе</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer class="bg-dark text-white text-center py-3 mt-4">
+        <div class="container">
+            <p class="mb-0">
+                Административная панель системы лояльности "Кофе Хауз" 
+                | <i class="bi bi-c-circle"></i> Колледж Метростроя, 2026
+            </p>
+            <p class="mb-0 text-muted">
+                Студент: Аушакимов И.С. | Группа: 38
+            </p>
+        </div>
+    </footer>
+
+    <!-- Подключение Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</body>
+</html>
